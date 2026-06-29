@@ -3,6 +3,8 @@
 ## Step 1 - Install NuGet Package
 
 ```cmd
+Install-Package Owin
+Install-Package Microsoft.Owin
 Install-Package Microsoft.Owin.Host.SystemWeb
 ```
 
@@ -19,6 +21,8 @@ public class Startup
 ```
 
 ## Step 3 - Add  `OwinStartup` assembly attribute
+
+Add the `OwinStartup` assembly attribute in the `AssemblyInfo.cs` file.
 
 ```c#
 [assembly: OwinStartup(typeof(AspNetWithOwinDemo.Startup))]
